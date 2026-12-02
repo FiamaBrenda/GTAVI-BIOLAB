@@ -5,9 +5,9 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 
-@Entity
+//@Entity
 public class Personagem {
-@Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+//@Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
     private String nome;
     private String categoria;

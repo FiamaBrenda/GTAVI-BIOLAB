@@ -1,7 +1,6 @@
 package com.vi.gta.controllers;
 
 import com.vi.gta.entities.Personagem;
-import com.vi.gta.repositories.PersonagemRepository;
 import com.vi.gta.service.PersonagemService;
 import org.springframework.web.bind.annotation.*;
 
