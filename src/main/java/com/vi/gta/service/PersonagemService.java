@@ -1,8 +1,6 @@
 package com.vi.gta.service;
 
 import com.vi.gta.entities.Personagem;
-import com.vi.gta.repositories.PersonagemRepository;
-import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
